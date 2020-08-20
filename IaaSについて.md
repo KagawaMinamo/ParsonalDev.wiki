@@ -63,8 +63,6 @@
     <a href="https://www.gate02.ne.jp/column/54/">IaaSってどんなもの？初心者でもわかる意味や特徴とは</a><br>
     <a href="https://www.gate02.ne.jp/column/51/">IaaSとPaaSの特徴は？2つの違いを理解しよう</a><br>
     <a href="https://www.gate02.ne.jp/column/51/">SaaS、PaaS、IaaSとは。3分で理解するそれぞれの違いとクラウド基礎知識について</a><br>
-    <a href="https://www.gate02.ne.jp/column/51/">IaaSとPaaSの特徴は？2つの違いを理解しよう</a><br>
-
 <h3>Amazon EC2について参考にしたサイト</h3>
     <a href="https://www.wafcharm.com/blog/ec2-for-beginners/">【EC2ってなに？】初心者でもわかる簡単 AWS 用語解説</a><br>
     <a href="https://techblog.nhn-techorus.com/archives/14797">Amazon EC2を初めて使う人に！注意すべきポイントは？</a><br>
