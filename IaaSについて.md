@@ -25,7 +25,7 @@
     </a>
 <h3>Amazon EC2について</h3>
     <a>
-        <h4>IaaSの一種である<href = "https://aws.amazon.com/jp/ec2/?did=ft_card&trk=ft_card">Amazon Elastic Compute Cloud</href>についても調べてみた</h4>
+        <h4>IaaSの一種であるについても調べてみた</h4>
         ・AWSで利用できるサービスの一つで、AWS上に仮想サーバを構築して自由に利用できる<br>
         →ストレージなどの機能追加するときは、AWSの他のサービスと組み合わせて使用できる<br>
         ・必要に応じて利用量(スペック)の変更ができるため、アクセス増加にも対応できる<br>
